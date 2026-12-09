@@ -33,7 +33,7 @@ Seja bem-vindo ao meu terminal pessoal! Sou um amante de tecnologia e estou semp
 ### ⌨️ Linguagens:
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,cpp,c" alt="Python, JavaScript, C++, C" />
 </p>
 
 ### 🌐 Front-end e Design:
