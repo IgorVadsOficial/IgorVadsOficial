@@ -18,11 +18,10 @@ Seja bem-vindo ao meu terminal pessoal! Sou um amante de tecnologia e estou semp
 ## 📚 Em que estou estudando:
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,git,github" alt="Python, Django, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,git,github" alt="Python, Git e GitHub" />
 </p>
 
 - 🐍 **Python**, a base de tudo o que estou aprendendo agora.
-- 🌐 **Django**, para criar aplicações web com Python.
 - 🔀 **Git** e **GitHub**, para versionar código e organizar meus projetos.
 
 ---
