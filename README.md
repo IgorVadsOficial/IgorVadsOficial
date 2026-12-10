@@ -118,10 +118,9 @@ Seja bem-vindo ao meu terminal pessoal! Sou um amante de tecnologia e estou semp
         <strong>Tecnologias:</strong> HTML5, CSS3, JavaScript e Google Fonts
       </p>
       <p>
-        <strong>Demonstração:</strong> https://igorvadsoficial.github.io/Projeto-de-webdesign/
-      </p>
-      <p>
         <a href="https://github.com/IgorVadsOficial/Projeto-de-webdesign">Ver projeto</a>
+        ·
+        <a href="https://igorvadsoficial.github.io/Projeto-de-webdesign/">Abrir demonstração</a>
         ·
         <a href="https://github.com/IgorVadsOficial/Projeto-de-webdesign/stargazers">Deixe uma ⭐</a>
       </p>
