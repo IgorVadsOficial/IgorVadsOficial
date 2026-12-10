@@ -100,7 +100,7 @@ Seja bem-vindo ao meu terminal pessoal! Sou um amante de tecnologia e estou semp
         habilidades, itens e batalhas.
       </p>
       <p>
-        <strong>Tecnologias:</strong> Python, Rich, POO, UML, Git e GitHub
+        <strong>Tecnologias:</strong> Python, Rich, POO, Git e GitHub
       </p>
       <p>
         <a href="https://github.com/IgorVadsOficial/Projeto-POO-PK-Arena">Ver projeto</a>
