@@ -88,6 +88,48 @@ Seja bem-vindo ao meu terminal pessoal! Sou um amante de tecnologia e estou semp
 
 ---
 
+## 🚀 Projetos em destaque:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚔️ Arena PK</h3>
+      <p>
+        Jogo de batalhas por turnos desenvolvido em Python, aplicando os conceitos
+        de programação orientada a objetos na criação de Pokémon, treinadores,
+        habilidades, itens e batalhas.
+      </p>
+      <p>
+        <strong>Tecnologias:</strong> Python, POO, UML, Git e GitHub
+      </p>
+      <p>
+        <a href="https://github.com/IgorVadsOficial/Projeto-POO-PK-Arena">Ver projeto</a>
+        ·
+        <a href="https://github.com/IgorVadsOficial/Projeto-POO-PK-Arena/stargazers">Deixe uma ⭐</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 ShopTech</h3>
+      <p>
+        Loja virtual estática de produtos de tecnologia, com páginas por categoria,
+        detalhes dos produtos, carrinho, pagamento, login, cadastro e contato.
+      </p>
+      <p>
+        <strong>Tecnologias:</strong> HTML5, CSS3, JavaScript e Google Fonts
+      </p>
+      <p>
+        <a href="https://github.com/IgorVadsOficial/Projeto-de-webdesign">Ver projeto</a>
+        ·
+        <a href="https://igorvadsoficial.github.io/Projeto-de-webdesign/">Abrir demonstração</a>
+        ·
+        <a href="https://github.com/IgorVadsOficial/Projeto-de-webdesign/stargazers">Deixe uma ⭐</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📊 Estatísticas do GitHub:
 
 <p align="center">
