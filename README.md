@@ -18,12 +18,11 @@ Seja bem-vindo ao meu terminal pessoal! Sou um amante de tecnologia e estou semp
 ## 📚 Em que estou estudando:
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,javascript,git,github" alt="Python, HTML, CSS, JavaScript, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,git,github" alt="Python, HTML, CSS, Git e GitHub" />
 </p>
 
 - 🐍 **Python**, a base de tudo o que estou aprendendo agora.
 - 🌐 **HTML** e **CSS**, para estruturar e estilizar páginas web.
-- ⚡ **JavaScript**, para adicionar interatividade às aplicações web.
 - 🔀 **Git** e **GitHub**, para versionar código e organizar meus projetos.
 
 ---
@@ -33,7 +32,7 @@ Seja bem-vindo ao meu terminal pessoal! Sou um amante de tecnologia e estou semp
 ### ⌨️ Linguagens:
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,javascript,cpp,c" alt="Python, JavaScript, C++, C" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C" />
 </p>
 
 ### 🌐 Front-end e Design:
